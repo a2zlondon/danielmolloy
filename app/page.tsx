@@ -7,6 +7,7 @@ import { Footer } from "@/components/footer";
 import { Testimonials } from "@/components/testimonials";
 import { FaqPageJsonLd } from "@/components/structured-data";
 import { DealConfidence } from "@/components/deal-confidence";
+import { Partnerships } from "@/components/partnerships";
 import { EngagementAnimation } from "@/components/engagement-animation";
 import { ExperienceIncludes } from "@/components/client-logo-banner";
 import { Card, CardContent } from "@/components/ui/card";
@@ -50,6 +51,7 @@ export default function Home() {
           </div>
         </section>
         <DealConfidence />
+        <Partnerships />
         <section className="py-24 bg-card">
           <div className="container mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-4xl mx-auto">
